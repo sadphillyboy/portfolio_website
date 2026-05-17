@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Onboarding Funnel Optimization — Case Study</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/project.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner container">
+      <a href="../index.html" class="nav-logo">Portfolio</a>
+      <ul class="nav-links">
+        <li><a href="../index.html#portfolio">&larr; Back to Portfolio</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <article class="project-page">
+    <header class="project-hero" style="--hue: 220">
+      <div class="container">
+        <a href="../index.html#portfolio" class="back-link">&larr; All Projects</a>
+        <h1>Onboarding Funnel Optimization</h1>
+        <div class="project-meta">
+          <span class="meta-tag">A/B Testing</span>
+          <span class="meta-tag">Funnel Analysis</span>
+          <span class="meta-tag">SQL</span>
+          <span class="meta-tag">Amplitude</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="container project-body">
+
+      <section class="project-section">
+        <h2>Overview</h2>
+        <p>
+          Led a comprehensive analysis and optimization of the user onboarding funnel
+          for a B2B SaaS platform, resulting in a significant increase in activation rates.
+          The project combined behavioral analytics with controlled experimentation to
+          identify and resolve key friction points in the first-time user experience.
+        </p>
+      </section>
+
+      <section class="project-section">
+        <h2>The Challenge</h2>
+        <p>
+          The product team observed that while sign-up volume was healthy, the percentage
+          of new users completing the onboarding flow and reaching "activation" (defined
+          as completing their first core workflow) was below industry benchmarks. There
+          was no clear consensus on where users were dropping off or why.
+        </p>
+        <div class="project-callout">
+          <strong>Key Question:</strong> Where in the onboarding funnel are users dropping off,
+          and which interventions will measurably improve activation rates?
+        </div>
+      </section>
+
+      <section class="project-section">
+        <h2>Methodology</h2>
+        <div class="method-grid">
+          <div class="method-card">
+            <h3>1. Funnel Instrumentation</h3>
+            <p>Defined a 7-step onboarding funnel and ensured complete event tracking
+            in Amplitude. Wrote SQL queries against the data warehouse to validate
+            event integrity across 120K+ new user sessions.</p>
+          </div>
+          <div class="method-card">
+            <h3>2. Drop-off Analysis</h3>
+            <p>Segmented funnel completion by acquisition channel, device type, and user
+            persona. Identified two steps with disproportionate drop-off rates (38% and
+            27% respectively).</p>
+          </div>
+          <div class="method-card">
+            <h3>3. Hypothesis Generation</h3>
+            <p>Combined quantitative signals with qualitative session recordings to
+            develop 6 testable hypotheses about the causes of drop-off at each
+            identified friction point.</p>
+          </div>
+          <div class="method-card">
+            <h3>4. A/B Testing Program</h3>
+            <p>Designed and ran 4 sequential A/B tests over 8 weeks, each with
+            pre-registered hypotheses, power analyses, and clearly defined success
+            metrics. Used Bayesian analysis for decision-making.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="project-section">
+        <h2>Key Findings</h2>
+        <ul class="findings-list">
+          <li>
+            <strong>Step 3 (Profile Setup):</strong> 38% drop-off was primarily driven by a
+            required field that 62% of users didn't have readily available. Making it optional
+            reduced drop-off by 22 percentage points.
+          </li>
+          <li>
+            <strong>Step 5 (First Workflow):</strong> Users who saw an interactive tutorial
+            were 2.4x more likely to complete activation vs. those who saw static instructions.
+          </li>
+          <li>
+            <strong>Channel-specific patterns:</strong> Users from paid acquisition channels
+            had 15% lower completion rates, suggesting a targeting/messaging mismatch.
+          </li>
+        </ul>
+      </section>
+
+      <section class="project-section">
+        <h2>Impact</h2>
+        <div class="impact-stats">
+          <div class="impact-stat">
+            <span class="impact-number">+31%</span>
+            <span class="impact-label">Increase in activation rate</span>
+          </div>
+          <div class="impact-stat">
+            <span class="impact-number">-42%</span>
+            <span class="impact-label">Reduction in onboarding drop-off</span>
+          </div>
+          <div class="impact-stat">
+            <span class="impact-number">+18%</span>
+            <span class="impact-label">Improvement in 30-day retention</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="project-section">
+        <h2>Reflection</h2>
+        <p>
+          This project demonstrated the value of pairing quantitative funnel analysis
+          with controlled experimentation. By grounding decisions in data rather than
+          intuition, we avoided the common trap of redesigning the entire onboarding
+          flow when targeted interventions at specific steps yielded outsized results.
+        </p>
+      </section>
+
+      <div class="project-nav">
+        <a href="../index.html#portfolio" class="btn btn-outline">&larr; All Projects</a>
+        <a href="project-survey.html" class="btn btn-primary">Next Project &rarr;</a>
+      </div>
+
+    </div>
+  </article>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 — UX Research Portfolio</p>
+      <p>Built with care. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../js/project-auth.js"></script>
+</body>
+</html>

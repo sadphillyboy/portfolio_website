@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Behavioral Segmentation Study — Case Study</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/project.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner container">
+      <a href="../index.html" class="nav-logo">Portfolio</a>
+      <ul class="nav-links">
+        <li><a href="../index.html#portfolio">&larr; Back to Portfolio</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <article class="project-page">
+    <header class="project-hero" style="--hue: 340">
+      <div class="container">
+        <a href="../index.html#portfolio" class="back-link">&larr; All Projects</a>
+        <h1>Behavioral Segmentation Study</h1>
+        <div class="project-meta">
+          <span class="meta-tag">Cluster Analysis</span>
+          <span class="meta-tag">Mixed Methods</span>
+          <span class="meta-tag">Python</span>
+          <span class="meta-tag">Mixpanel</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="container project-body">
+
+      <section class="project-section">
+        <h2>Overview</h2>
+        <p>
+          Developed a data-driven behavioral segmentation model that replaced the
+          company's existing demographic-based personas with evidence-based user
+          archetypes grounded in actual product usage patterns. The new segments
+          became the foundation for personalization strategy and product prioritization.
+        </p>
+      </section>
+
+      <section class="project-section">
+        <h2>The Challenge</h2>
+        <p>
+          The existing user personas were based on demographics and self-reported
+          goals from a survey conducted 3 years prior. Product teams found them
+          too generic to guide design decisions, and the marketing team suspected
+          that actual usage patterns diverged significantly from the stated
+          preferences in the persona descriptions.
+        </p>
+        <div class="project-callout">
+          <strong>Key Question:</strong> Can we identify meaningful, actionable user
+          segments based on observed behavior, and do these behavioral segments
+          tell a different story than our demographic personas?
+        </div>
+      </section>
+
+      <section class="project-section">
+        <h2>Methodology</h2>
+        <div class="method-grid">
+          <div class="method-card">
+            <h3>1. Feature Extraction</h3>
+            <p>Extracted 60+ behavioral features from 6 months of Mixpanel event data
+            covering 150K active users: session patterns, feature usage, content
+            consumption, collaboration behaviors, and workflow sequences.</p>
+          </div>
+          <div class="method-card">
+            <h3>2. Dimensionality Reduction</h3>
+            <p>Applied PCA to reduce the feature space to 12 principal components
+            (85% variance explained), then used t-SNE for visualization and
+            initial cluster pattern identification.</p>
+          </div>
+          <div class="method-card">
+            <h3>3. Cluster Analysis</h3>
+            <p>Evaluated K-means, DBSCAN, and Gaussian Mixture Models. Selected GMM
+            with 5 components based on BIC, silhouette scores, and interpretability.
+            Validated stability through bootstrap resampling.</p>
+          </div>
+          <div class="method-card">
+            <h3>4. Qualitative Enrichment</h3>
+            <p>Conducted 20 follow-up interviews (4 per segment) to understand
+            motivations, goals, and pain points behind the behavioral patterns.
+            Developed rich persona narratives grounded in both quant and qual data.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="project-section">
+        <h2>Key Findings</h2>
+        <ul class="findings-list">
+          <li>
+            <strong>5 distinct behavioral segments</strong> emerged: Power Collaborators (18%),
+            Solo Builders (25%), Explorers (22%), Efficiency Seekers (20%), and
+            Dormant Users (15%).
+          </li>
+          <li>
+            <strong>Demographics ≠ behavior:</strong> The existing personas predicted
+            actual behavior cluster membership with only 31% accuracy. Users in
+            the same demographic persona often fell into 3–4 different behavioral segments.
+          </li>
+          <li>
+            <strong>Revenue correlation:</strong> Power Collaborators (18% of users) drove
+            42% of expansion revenue, while Efficiency Seekers had the highest NPS
+            but lowest expansion rates — revealing that satisfaction and revenue growth
+            have different behavioral drivers.
+          </li>
+        </ul>
+      </section>
+
+      <section class="project-section">
+        <h2>Impact</h2>
+        <div class="impact-stats">
+          <div class="impact-stat">
+            <span class="impact-number">5</span>
+            <span class="impact-label">Behavioral segments identified</span>
+          </div>
+          <div class="impact-stat">
+            <span class="impact-number">150K</span>
+            <span class="impact-label">Users analyzed</span>
+          </div>
+          <div class="impact-stat">
+            <span class="impact-number">+24%</span>
+            <span class="impact-label">Personalization engagement lift</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="project-section">
+        <h2>Reflection</h2>
+        <p>
+          This project highlighted the importance of grounding personas in observed
+          behavior rather than self-reported preferences. The mixed-methods approach
+          — starting with quantitative clustering and enriching with qualitative
+          interviews — produced segments that were both statistically robust and
+          narratively compelling for stakeholders. The segments have been integrated
+          into the product analytics platform, enabling real-time segment-level
+          monitoring.
+        </p>
+      </section>
+
+      <div class="project-nav">
+        <a href="project-metrics.html" class="btn btn-outline">&larr; Previous Project</a>
+        <a href="../index.html#portfolio" class="btn btn-primary">All Projects &rarr;</a>
+      </div>
+
+    </div>
+  </article>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 — UX Research Portfolio</p>
+      <p>Built with care. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../js/project-auth.js"></script>
+</body>
+</html>

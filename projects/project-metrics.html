@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Metrics Framework — Case Study</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/project.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner container">
+      <a href="../index.html" class="nav-logo">Portfolio</a>
+      <ul class="nav-links">
+        <li><a href="../index.html#portfolio">&larr; Back to Portfolio</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <article class="project-page">
+    <header class="project-hero" style="--hue: 30">
+      <div class="container">
+        <a href="../index.html#portfolio" class="back-link">&larr; All Projects</a>
+        <h1>Product Metrics Framework</h1>
+        <div class="project-meta">
+          <span class="meta-tag">KPI Design</span>
+          <span class="meta-tag">Stakeholder Research</span>
+          <span class="meta-tag">Looker</span>
+          <span class="meta-tag">Cross-functional</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="container project-body">
+
+      <section class="project-section">
+        <h2>Overview</h2>
+        <p>
+          Led the development of a unified product metrics framework for a multi-product
+          organization, creating a shared measurement language across engineering, product,
+          design, and marketing. The framework established north star metrics, guardrail
+          metrics, and a hierarchical KPI structure that aligned team-level goals with
+          company-level outcomes.
+        </p>
+      </section>
+
+      <section class="project-section">
+        <h2>The Challenge</h2>
+        <p>
+          The organization had grown rapidly through acquisitions, resulting in 4 product
+          lines each tracking different metrics with different definitions. "Engagement,"
+          "activation," and "retention" meant different things to different teams, making
+          cross-product comparison impossible and executive reporting unreliable.
+        </p>
+        <div class="project-callout">
+          <strong>Key Question:</strong> How can we create a metrics framework that enables
+          consistent measurement across product lines while preserving team autonomy
+          in tracking product-specific signals?
+        </div>
+      </section>
+
+      <section class="project-section">
+        <h2>Methodology</h2>
+        <div class="method-grid">
+          <div class="method-card">
+            <h3>1. Stakeholder Discovery</h3>
+            <p>Conducted structured interviews with 28 stakeholders across 4 product
+            lines to understand current metric usage, decision-making processes, and
+            pain points with existing measurement approaches.</p>
+          </div>
+          <div class="method-card">
+            <h3>2. Metric Inventory & Audit</h3>
+            <p>Cataloged 120+ tracked metrics across all products, mapping definitions,
+            data sources, and usage frequency. Identified 34 metrics with conflicting
+            definitions across teams.</p>
+          </div>
+          <div class="method-card">
+            <h3>3. Framework Design</h3>
+            <p>Designed a 3-tier framework: company-level north stars, product-level
+            health metrics, and team-level input metrics. Each tier has standardized
+            definitions while allowing product-specific extensions.</p>
+          </div>
+          <div class="method-card">
+            <h3>4. Implementation & Dashboarding</h3>
+            <p>Built standardized Looker dashboards for each tier, with automated
+            data validation and alerting. Created a metric dictionary with
+            SQL definitions for every metric in the framework.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="project-section">
+        <h2>Key Findings</h2>
+        <ul class="findings-list">
+          <li>
+            <strong>Definition misalignment:</strong> 28% of tracked metrics had materially
+            different definitions across teams. "Monthly Active User" alone had 5 different
+            definitions — the most restrictive counted 40% fewer users than the most permissive.
+          </li>
+          <li>
+            <strong>Metric overload:</strong> Teams were tracking an average of 30 metrics
+            each, but stakeholder interviews revealed that only 6–8 were regularly used
+            in decision-making. The rest were "inherited" from previous reporting setups.
+          </li>
+          <li>
+            <strong>Leading indicators:</strong> Through regression analysis, identified 3
+            input metrics per product line that were most predictive of the company-level
+            north star, enabling teams to focus on high-leverage activities.
+          </li>
+        </ul>
+      </section>
+
+      <section class="project-section">
+        <h2>Impact</h2>
+        <div class="impact-stats">
+          <div class="impact-stat">
+            <span class="impact-number">120+</span>
+            <span class="impact-label">Metrics audited and rationalized</span>
+          </div>
+          <div class="impact-stat">
+            <span class="impact-number">4</span>
+            <span class="impact-label">Product lines unified under one framework</span>
+          </div>
+          <div class="impact-stat">
+            <span class="impact-number">60%</span>
+            <span class="impact-label">Reduction in executive reporting prep time</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="project-section">
+        <h2>Reflection</h2>
+        <p>
+          This project was as much about organizational alignment as it was about metrics.
+          The biggest challenge wasn't technical — it was building consensus across teams
+          with different measurement cultures. I learned that the process of co-creating
+          metric definitions is itself a powerful alignment tool, often more valuable than
+          the final framework document.
+        </p>
+      </section>
+
+      <div class="project-nav">
+        <a href="project-retention.html" class="btn btn-outline">&larr; Previous Project</a>
+        <a href="project-segmentation.html" class="btn btn-primary">Next Project &rarr;</a>
+      </div>
+
+    </div>
+  </article>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 — UX Research Portfolio</p>
+      <p>Built with care. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../js/project-auth.js"></script>
+</body>
+</html>
