@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Global User Satisfaction Survey — Case Study</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/project.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner container">
+      <a href="../index.html" class="nav-logo">Portfolio</a>
+      <ul class="nav-links">
+        <li><a href="../index.html#portfolio">&larr; Back to Portfolio</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <article class="project-page">
+    <header class="project-hero" style="--hue: 160">
+      <div class="container">
+        <a href="../index.html#portfolio" class="back-link">&larr; All Projects</a>
+        <h1>Global User Satisfaction Survey</h1>
+        <div class="project-meta">
+          <span class="meta-tag">Survey Design</span>
+          <span class="meta-tag">Factor Analysis</span>
+          <span class="meta-tag">Qualtrics</span>
+          <span class="meta-tag">R</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="container project-body">
+
+      <section class="project-section">
+        <h2>Overview</h2>
+        <p>
+          Designed and executed a large-scale user satisfaction survey across 12 markets
+          to establish baseline satisfaction metrics and identify the key drivers of
+          user sentiment for a consumer software product with 2M+ monthly active users.
+        </p>
+      </section>
+
+      <section class="project-section">
+        <h2>The Challenge</h2>
+        <p>
+          The product team lacked a consistent, quantitative measure of user satisfaction
+          that could be tracked over time and compared across markets. Existing feedback
+          was anecdotal, fragmented across support channels, and not representative of the
+          full user base.
+        </p>
+        <div class="project-callout">
+          <strong>Key Question:</strong> What dimensions of the product experience most
+          strongly predict overall user satisfaction, and how do these vary by market?
+        </div>
+      </section>
+
+      <section class="project-section">
+        <h2>Methodology</h2>
+        <div class="method-grid">
+          <div class="method-card">
+            <h3>1. Survey Instrument Design</h3>
+            <p>Developed a 35-item survey instrument covering 8 hypothesized satisfaction
+            dimensions. Conducted cognitive pretesting with 15 participants and piloted
+            with N=200 before full launch.</p>
+          </div>
+          <div class="method-card">
+            <h3>2. Sampling Strategy</h3>
+            <p>Implemented stratified random sampling across 12 markets, with quotas
+            by tenure, usage frequency, and subscription tier. Achieved N=5,200 with
+            a 23% response rate.</p>
+          </div>
+          <div class="method-card">
+            <h3>3. Exploratory Factor Analysis</h3>
+            <p>Used principal axis factoring with oblimin rotation in R to identify
+            the underlying factor structure. Retained 5 factors explaining 68% of
+            total variance.</p>
+          </div>
+          <div class="method-card">
+            <h3>4. Driver Analysis</h3>
+            <p>Built multiple regression models to quantify the relative importance
+            of each factor in predicting overall satisfaction (OSAT). Ran separate
+            models by market segment to detect regional differences.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="project-section">
+        <h2>Key Findings</h2>
+        <ul class="findings-list">
+          <li>
+            <strong>Primary driver:</strong> "Reliability & Performance" was the strongest
+            predictor of OSAT across all markets (β = 0.38, p &lt; .001), outweighing
+            feature richness and visual design.
+          </li>
+          <li>
+            <strong>Market variation:</strong> In APAC markets, "Localization Quality"
+            emerged as the second-strongest driver (β = 0.29), while in NA/EU it was
+            non-significant — revealing a critical gap in the localization strategy.
+          </li>
+          <li>
+            <strong>Tenure effect:</strong> Users in their first 6 months weighted
+            "Ease of Learning" 2.8x higher than long-term users, who prioritized
+            "Advanced Functionality."
+          </li>
+        </ul>
+      </section>
+
+      <section class="project-section">
+        <h2>Impact</h2>
+        <div class="impact-stats">
+          <div class="impact-stat">
+            <span class="impact-number">5,200</span>
+            <span class="impact-label">Survey respondents across 12 markets</span>
+          </div>
+          <div class="impact-stat">
+            <span class="impact-number">5</span>
+            <span class="impact-label">Satisfaction dimensions identified</span>
+          </div>
+          <div class="impact-stat">
+            <span class="impact-number">3</span>
+            <span class="impact-label">Product roadmap priorities reshaped</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="project-section">
+        <h2>Reflection</h2>
+        <p>
+          The survey program became a quarterly tracking study that continues to inform
+          product strategy. The factor structure has proven stable across waves, providing
+          a reliable framework for measuring progress. The market-specific insights were
+          particularly valuable in shifting the team's assumption that satisfaction drivers
+          were universal.
+        </p>
+      </section>
+
+      <div class="project-nav">
+        <a href="project-onboarding.html" class="btn btn-outline">&larr; Previous Project</a>
+        <a href="project-retention.html" class="btn btn-primary">Next Project &rarr;</a>
+      </div>
+
+    </div>
+  </article>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 — UX Research Portfolio</p>
+      <p>Built with care. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../js/project-auth.js"></script>
+</body>
+</html>

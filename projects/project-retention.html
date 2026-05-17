@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Retention Cohort Analysis — Case Study</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/project.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner container">
+      <a href="../index.html" class="nav-logo">Portfolio</a>
+      <ul class="nav-links">
+        <li><a href="../index.html#portfolio">&larr; Back to Portfolio</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <article class="project-page">
+    <header class="project-hero" style="--hue: 280">
+      <div class="container">
+        <a href="../index.html#portfolio" class="back-link">&larr; All Projects</a>
+        <h1>Retention Cohort Analysis</h1>
+        <div class="project-meta">
+          <span class="meta-tag">Cohort Modeling</span>
+          <span class="meta-tag">Python</span>
+          <span class="meta-tag">Tableau</span>
+          <span class="meta-tag">Predictive Analytics</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="container project-body">
+
+      <section class="project-section">
+        <h2>Overview</h2>
+        <p>
+          Built a cohort-based retention analysis framework to understand user lifecycle
+          patterns, identify early indicators of churn, and develop predictive models
+          that enabled the product team to intervene proactively with at-risk users.
+        </p>
+      </section>
+
+      <section class="project-section">
+        <h2>The Challenge</h2>
+        <p>
+          The company was experiencing a steady decline in 90-day retention despite
+          growing acquisition. Leadership needed to understand whether the problem
+          was worsening over time (cohort-specific) or structural (affecting all users
+          equally), and which behavioral signals could predict churn early enough
+          to intervene.
+        </p>
+        <div class="project-callout">
+          <strong>Key Question:</strong> Are retention trends cohort-specific or
+          systemic, and can we predict churn risk within the first 14 days of usage?
+        </div>
+      </section>
+
+      <section class="project-section">
+        <h2>Methodology</h2>
+        <div class="method-grid">
+          <div class="method-card">
+            <h3>1. Cohort Definition & Tracking</h3>
+            <p>Defined monthly sign-up cohorts over 18 months and built retention
+            curves at Day 1, 7, 14, 30, 60, and 90. Used Python (pandas) for data
+            processing across 800K+ user records.</p>
+          </div>
+          <div class="method-card">
+            <h3>2. Behavioral Feature Engineering</h3>
+            <p>Extracted 45 behavioral features from the first 14 days of usage,
+            including session frequency, feature breadth, content created, and
+            social interactions.</p>
+          </div>
+          <div class="method-card">
+            <h3>3. Survival Analysis</h3>
+            <p>Applied Kaplan-Meier estimators and Cox proportional hazards models
+            to identify which early behaviors were most strongly associated with
+            long-term retention.</p>
+          </div>
+          <div class="method-card">
+            <h3>4. Predictive Modeling</h3>
+            <p>Trained a gradient-boosted classifier (XGBoost) to predict 90-day
+            churn using Day-14 features. Achieved AUC of 0.82 on held-out test set,
+            validated with 5-fold cross-validation.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="project-section">
+        <h2>Key Findings</h2>
+        <ul class="findings-list">
+          <li>
+            <strong>Cohort effect confirmed:</strong> Recent cohorts (last 6 months) showed
+            15% lower Day-30 retention than earlier cohorts, correlating with a shift in
+            acquisition channel mix toward lower-intent sources.
+          </li>
+          <li>
+            <strong>Critical window:</strong> Days 3–7 were the most predictive period for
+            long-term retention. Users who completed 3+ core actions in this window had
+            4.2x higher 90-day retention.
+          </li>
+          <li>
+            <strong>Social features matter:</strong> Users who connected with at least one
+            other user in the first week had 2.8x higher retention, making "social
+            activation" the strongest individual predictor.
+          </li>
+        </ul>
+      </section>
+
+      <section class="project-section">
+        <h2>Impact</h2>
+        <div class="impact-stats">
+          <div class="impact-stat">
+            <span class="impact-number">0.82</span>
+            <span class="impact-label">AUC for churn prediction model</span>
+          </div>
+          <div class="impact-stat">
+            <span class="impact-number">+12%</span>
+            <span class="impact-label">Improvement in 90-day retention</span>
+          </div>
+          <div class="impact-stat">
+            <span class="impact-number">3</span>
+            <span class="impact-label">Intervention programs launched</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="project-section">
+        <h2>Reflection</h2>
+        <p>
+          The cohort framework became a standing artifact that the product and growth
+          teams reference weekly. The churn prediction model was operationalized into
+          an automated alerting system that flags at-risk users for targeted re-engagement
+          campaigns. This project reinforced that retention analysis is most powerful
+          when it connects observational data to actionable intervention points.
+        </p>
+      </section>
+
+      <div class="project-nav">
+        <a href="project-survey.html" class="btn btn-outline">&larr; Previous Project</a>
+        <a href="project-metrics.html" class="btn btn-primary">Next Project &rarr;</a>
+      </div>
+
+    </div>
+  </article>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 — UX Research Portfolio</p>
+      <p>Built with care. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../js/project-auth.js"></script>
+</body>
+</html>
